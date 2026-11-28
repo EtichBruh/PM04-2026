@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "OZjFasyiOHA=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\nekoT\\Documents\\Файло помойка колледж\\Практика 4 курс\\04 учебная\\Shop-variant-24\\stands\\Shop-source\\Shop.csproj",
+  "expectedPackageFiles": [
+    "D:\\.nuget\\Packages\\microsoft.netcore.app.ref\\10.0.15\\microsoft.netcore.app.ref.10.0.15.nupkg.sha512",
+    "D:\\.nuget\\Packages\\microsoft.windowsdesktop.app.ref\\10.0.15\\microsoft.windowsdesktop.app.ref.10.0.15.nupkg.sha512",
+    "D:\\.nuget\\Packages\\microsoft.aspnetcore.app.ref\\10.0.15\\microsoft.aspnetcore.app.ref.10.0.15.nupkg.sha512",
+    "D:\\.nuget\\Packages\\microsoft.netcore.app.host.win-x64\\10.0.15\\microsoft.netcore.app.host.win-x64.10.0.15.nupkg.sha512"
+  ],
+  "logs": []
+}
